@@ -442,7 +442,7 @@ export default function Home() {
           className="flex justify-center mb-12"
         >
           <a
-            href="https://wa.me/628XXXXXXXXXX?text=Halo%20Zharfan,%20saya%20ingin%20mendiskusikan%20proyek%20dengan%20Anda"
+            href="https://wa.me/6288227574417?text=Halo%20Zharfan,%20saya%20ingin%20mendiskusikan%20proyek%20dengan%20Anda"
             target="_blank"
             rel="noopener noreferrer"
             className="px-8 py-4 bg-green-500 text-black font-semibold rounded-2xl hover:bg-green-400 transition"
@@ -514,7 +514,7 @@ export default function Home() {
 
             {/* WA BUTTON */}
             <a
-              href="https://wa.me/628XXXXXXXXXX"
+              href="https://wa.me/6288227574417"
               target="_blank"
               className="w-16 h-16 rounded-full bg-green-500 flex items-center justify-center shadow-2xl hover:scale-110 transition animate-bounce"
             >
